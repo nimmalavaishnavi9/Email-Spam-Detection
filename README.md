@@ -85,8 +85,5 @@ We save the trained model and TF-IDF vectorizer using Joblib so they can be reus
 
 This project demonstrates how Machine Learning and NLP can be used to identify unwanted messages. It provides a simple automated approach to classifying messages as Spam or Genuine.
 
-## 7. Short Interview Explanation
-
-"My project is Email Spam Detection using Machine Learning. I used a labelled SMS dataset containing spam and genuine messages. First, I preprocessed the data and converted text into numerical features using TF-IDF. Then I trained a Multinomial Naive Bayes classifier to identify spam messages. Finally, I evaluated the model using accuracy, a classification report and a confusion matrix, and tested it with new user-entered messages."
 
 **In one sentence:** This project uses Machine Learning to identify whether a message is spam or genuine based on its text content.
